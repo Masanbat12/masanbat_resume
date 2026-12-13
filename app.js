@@ -150,7 +150,7 @@
     closeLine: "בקורות החיים יש את הרשימה המלאה של הקורסים, הפרויקטים והתאריכים.",
     a11yLink: "הצהרת נגישות",
     linkOf: "{link}, {project}",
-    title: "Masanbat Mulu, מפתח תוכנה (AI ו-Web)",
+    title: "Masanbat Mulu, קורות חיים ותיק עבודות",
     filterShown: "מוצגים {n} פרויקטים"
   };
 
