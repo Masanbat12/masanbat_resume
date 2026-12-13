@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="MM">
+  <!-- Site logo: <MM/> on a dark rounded tile. Drawn as strokes so it needs no font and stays sharp at 16px. -->
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#232a35"/><stop offset="1" stop-color="#11151c"/></linearGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="3" y="3" width="114" height="114" rx="28" fill="url(#t)" stroke="#ffffff" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="9" y="9" width="102" height="102" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="1.5"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <g stroke="#34d399" filter="url(#g)">
+      <polyline points="27,49 19,60 27,71"/>
+      <line x1="88" y1="44" x2="82" y2="76"/>
+      <polyline points="94,49 102,60 94,71"/>
+    </g>
+    <path fill="#ffffff" stroke="none" d="M33 74V46H38.5L43.0 61L47.5 46H53V74H47.5V56L43.0 69L38.5 56V74ZM56 74V46H61.5L66.0 61L70.5 46H76V74H70.5V56L66.0 69L61.5 56V74Z"/>
+  </g>
+</svg>

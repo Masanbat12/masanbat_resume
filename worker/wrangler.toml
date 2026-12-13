@@ -1,0 +1,8 @@
+# Cloudflare Worker config for the visit tracker. Secrets are NOT here: set them with `wrangler secret put`.
+name = "portfolio-visits"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Comma-separated list of origins allowed to send beacons. Add http://localhost:8080 only while testing.
+ALLOWED_ORIGINS = "https://masanbat12.github.io"

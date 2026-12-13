@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <!-- The hero enters once on load; skipped under reduced motion (CSS). -->
+  <script>document.documentElement.classList.add("m-enter")</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masanbat Mulu, Software Developer (AI & Web)</title>
+  <meta name="description" content="Masanbat (Messi) Mulu, B.Sc. Computer Science (HIT), open to junior developer roles. Web apps and AI tools: CyberQuest 14, GlowTone, SmartQuery, HallSense, with demo videos.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="canonical" href="https://masanbat12.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / Twitter: how the link looks when shared on LinkedIn, WhatsApp, email clients. -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://masanbat12.github.io/">
+  <meta property="og:title" content="Masanbat Mulu, Software Developer (AI & Web)">
+  <meta property="og:description" content="Open to junior developer roles. Web apps and AI tools in Hebrew and English, with demo videos.">
+  <meta property="og:image" content="https://masanbat12.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Before first paint: apply a saved theme, and switch to Hebrew only if the visitor chose it (?lang=he or saved). English is the default. -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem("theme"); l = localStorage.getItem("lang"); } catch (e) {}
+      if (t === "light" || t === "dark") d.dataset.theme = t;
+      var q = new URLSearchParams(location.search).get("lang");
+      if (q === "he" || q === "en") l = q;
+      if (l === "he") { d.lang = "he"; d.dir = "rtl"; }
+    })();
+  </script>
+  <link rel="preload" href="assets/fonts/heebo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="assets/avatar/avatar-welcome-768.webp" imagesrcset="assets/avatar/avatar-welcome-480.webp 480w, assets/avatar/avatar-welcome-768.webp 768w" imagesizes="(min-width: 1100px) 460px, 240px">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="mark" href="#top" aria-label="Masanbat Mulu, back to top"><img class="mark-logo" src="logo.svg" alt="" width="40" height="40"></a>
+      <nav aria-label="Sections" data-i18n-attr="aria-label:navLabel">
+        <ul class="nav">
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#stack" data-i18n="navStack">Stack</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <!-- The language switch is a labelled burgundy button, so Hebrew readers spot it immediately. -->
+        <button type="button" class="lang-btn" id="lang-toggle" lang="he">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+          <span id="lang-label">עברית</span>
+        </button>
+        <button type="button" class="tool" id="theme-toggle" aria-label="Switch to light theme" data-i18n-attr="aria-label:themeToLight">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="btn btn-primary cv-link top-cv" href="assets/cv.pdf" download="Masanbat-Mulu-CV.pdf" data-cv hidden data-i18n="cv">Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!--
+      Hero, built for a 15-second recruiter scan:
+      start column = who, role, one-line pitch, CV and contact;
+      end column = availability, core skills, and the three projects worth opening first.
+    -->
+    <!-- AvatarScroll: the avatar stays in a sticky column beside hero, About/Contact and Projects,
+         and changes pose (welcome, thinking, coding) as each scene reaches the middle of the screen. -->
+    <div class="story wrap" data-avatar-scroll>
+    <div class="story-content">
+    <section class="hero" id="top" data-scene="welcome" data-enter data-track="hero" aria-labelledby="name">
+      <div class="hero-main">
+        <img class="avatar-inline avatar-inline-welcome" src="assets/avatar/avatar-welcome-480.webp" srcset="assets/avatar/avatar-welcome-480.webp 480w, assets/avatar/avatar-welcome-768.webp 768w" sizes="240px" width="480" height="720" alt="Masanbat Mulu" decoding="async">
+        <p class="badge"><span class="dot" aria-hidden="true"></span><span data-i18n="badge">Open to junior developer roles</span></p>
+        <h1 id="name">Masanbat Mulu</h1>
+        <p class="role" data-i18n="role">Software Developer, AI &amp; Web</p>
+        <p class="lede" data-i18n="lede">I build web apps that people can use today, in Hebrew and English.</p>
+        <p class="meta" data-i18n="meta">B.Sc. Computer Science, Holon Institute of Technology (HIT), 2026. Netanya, Israel.</p>
+        <div class="cta">
+          <a class="btn btn-primary cv-link" href="assets/cv.pdf" download="Masanbat-Mulu-CV.pdf" data-cv hidden data-i18n="cv">Download CV</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="contactCta">Contact me</a>
+        </div>
+      </div>
+
+      <div class="glance" role="region" aria-labelledby="glance-h">
+        <p id="glance-h" class="glance-h" data-i18n="glanceH">Start here</p>
+        <ol class="picks">
+          <li><a href="#p-cyber"><strong>CyberQuest 14</strong><span data-i18n="pickCyber">A live cybersecurity course with 28 browser labs</span></a></li>
+          <li><a href="#p-glow"><strong>GlowTone</strong><span data-i18n="pickGlow">Skin-tone colour matching, in early access</span></a></li>
+          <li><a href="#p-sq"><strong>SmartQuery</strong><span data-i18n="pickSq">A RAG search engine built without LangChain</span></a></li>
+        </ol>
+        <p class="glance-h" data-i18n="coreH">Core skills</p>
+        <ul class="tags">
+          <li><span class="ico" style="--i:url(assets/icons/python.svg)" aria-hidden="true"></span>Python</li><li><span class="ico" style="--i:url(assets/icons/javascript.svg)" aria-hidden="true"></span>JavaScript</li><li><span class="ico" style="--i:url(assets/icons/openjdk.svg)" aria-hidden="true"></span>Java</li><li><span class="ico" style="--i:url(assets/icons/c.svg)" aria-hidden="true"></span><span class="ico" style="--i:url(assets/icons/cplusplus.svg)" aria-hidden="true"></span>C / C++</li><li><span class="ico" style="--i:url(assets/icons/gen-database.svg)" aria-hidden="true"></span>SQL</li><li><span class="ico" style="--i:url(assets/icons/firebase.svg)" aria-hidden="true"></span>Firebase</li><li><span class="ico" style="--i:url(assets/icons/gen-search.svg)" aria-hidden="true"></span>RAG</li><li><span class="ico" style="--i:url(assets/icons/git.svg)" aria-hidden="true"></span>Git</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About and contact right after the hero (owner's choice): who I am and how to reach me come before the work. -->
+    <section class="section split" data-scene="thinking" aria-label="About and contact" data-i18n-attr="aria-label:splitLabel">
+      <img class="avatar-inline avatar-inline-thinking" src="assets/avatar/avatar-thinking-480.webp" srcset="assets/avatar/avatar-thinking-480.webp 480w, assets/avatar/avatar-thinking-768.webp 768w" sizes="240px" width="480" height="720" alt="" decoding="async" loading="lazy">
+      <div id="about" data-track="about">
+        <h2 data-i18n="aboutH">About</h2>
+        <p data-i18n="about1">I'm Masanbat, Messi to most people. I have a B.Sc. in Computer Science from the Holon Institute of Technology and I'm looking for my first role as a software developer.</p>
+        <p data-i18n="about2">Outside of code I'm a creative person: I love making art, I play sports, and I'm always learning something new.</p>
+        <p data-i18n="about3">Relevant courses: Data Structures, Algorithms, Operating Systems, Automata and Formal Languages, Computability and Complexity. Hebrew is my native language and my English is at a professional level.</p>
+      </div>
+
+      <div id="contact" class="cta-panel" data-track="contact">
+        <h2 data-i18n="contactH">Let's talk</h2>
+        <p data-i18n="contactIntro">Hiring for a junior developer role? I'd be glad to hear from you.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="mailto:masanbat12@gmail.com" data-i18n="emailBtn">Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/masanbat/"><span class="ico" style="--i:url(assets/icons/gen-linkedin.svg)" aria-hidden="true"></span>LinkedIn</a>
+          <a class="btn btn-ghost cv-link" href="assets/cv.pdf" download="Masanbat-Mulu-CV.pdf" data-cv hidden data-i18n="cvShort">CV (PDF)</a>
+        </div>
+        <ul class="contact">
+          <li><span class="sk"><span class="ico" style="--i:url(assets/icons/gmail.svg)" aria-hidden="true"></span><span data-i18n="email">Email</span></span><a href="mailto:masanbat12@gmail.com" dir="ltr">masanbat12@gmail.com</a></li>
+          <li><span><span class="ico" style="--i:url(assets/icons/github.svg)" aria-hidden="true"></span>GitHub</span><a href="https://github.com/Masanbat12" dir="ltr">github.com/Masanbat12</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects: two wide features, then six cards in an even grid (3 + 3 on desktop). Filters use data-tags. -->
+    <section class="section" id="projects" data-scene="coding" data-track="projects" aria-labelledby="projects-h">
+      <img class="avatar-inline avatar-inline-coding" src="assets/avatar/avatar-coding-480.webp" srcset="assets/avatar/avatar-coding-480.webp 480w, assets/avatar/avatar-coding-768.webp 768w" sizes="240px" width="480" height="720" alt="" decoding="async" loading="lazy">
+      <div class="section-head">
+        <h2 id="projects-h" data-i18n="projectsH">Projects</h2>
+        <p class="intro" data-i18n="projectsIntro">Most projects have a short demo video. Videos play only when you press play.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects" data-i18n-attr="aria-label:filterLabel" hidden>
+        <button type="button" class="chip" data-filter="all" aria-pressed="true" data-i18n="fAll">All</button>
+        <button type="button" class="chip" data-filter="ai" aria-pressed="false">AI</button>
+        <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="chip" data-filter="mobile" aria-pressed="false" data-i18n="fMobile">Mobile</button>
+        <button type="button" class="chip" data-filter="data" aria-pressed="false" data-i18n="fData">Data and ML</button>
+        <button type="button" class="chip" data-filter="systems" aria-pressed="false" data-i18n="fSystems">Systems</button>
+      </div>
+      <p class="filter-status" aria-live="polite" id="filter-status"></p>
+
+      <div class="features">
+        <article class="card featured" id="p-cyber" data-tags="web security">
+          <figure class="media">
+            <video controls preload="metadata" playsinline src="https://github.com/user-attachments/assets/5e07451e-115c-4e05-9edf-0b7a358757cd#t=1" aria-label="CyberQuest 14 demo video" data-i18n-attr="aria-label:vCyber"></video>
+          </figure>
+          <div class="card-body">
+            <p class="kicker" data-i18n="kLive">Live, free to use</p>
+            <h3>CyberQuest 14</h3>
+            <p class="summary" data-i18n="sCyber">A Hebrew course that teaches cybersecurity from zero in 14 days.</p>
+            <ul class="points">
+              <li data-i18n="cy1">14 daily lessons, each with an attack lab and a defence lab: 28 labs that run in the browser</li>
+              <li data-i18n="cy2">A final quiz and a certificate, with progress saved on the device</li>
+              <li data-i18n="cy3">No dependencies and no server, with strict security headers</li>
+            </ul>
+            <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/javascript.svg)" aria-hidden="true"></span>JavaScript</li><li><span class="ico" style="--i:url(assets/icons/html5.svg)" aria-hidden="true"></span>HTML</li><li><span class="ico" style="--i:url(assets/icons/css.svg)" aria-hidden="true"></span>CSS</li></ul>
+            <p class="links">
+              <a class="btn btn-primary" href="https://cybersprint14.netlify.app/" data-i18n="openCyber">Open CyberQuest 14</a>
+              <a href="https://github.com/Masanbat12/CyberSprint14" data-i18n="code">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="card featured" id="p-glow" data-tags="ai web">
+          <figure class="media">
+            <video controls preload="metadata" playsinline src="https://github.com/user-attachments/assets/94469c1c-6387-4bc0-b0a9-69f165b77ac2#t=9" aria-label="StyleMatch AI promo video, the first version of GlowTone" data-i18n-attr="aria-label:vGlow"></video>
+          </figure>
+          <div class="card-body">
+            <p class="kicker" data-i18n="kEarly">Early access</p>
+            <h3>GlowTone</h3>
+            <p class="summary" data-i18n="sGlow">Matches clothing colours to your skin tone, with a 3D avatar and an outfit match score.</p>
+            <ul class="points">
+              <li data-i18n="gl1">Started as StyleMatch AI in Python and Streamlit (in the video), then rebuilt in JavaScript</li>
+              <li data-i18n="gl2">Scores outfits out of 100 across ten checks, calibrated on 44 hand-scored outfits</li>
+              <li data-i18n="gl3">An AI stylist that answers only from the engine's own results</li>
+            </ul>
+            <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/javascript.svg)" aria-hidden="true"></span>JavaScript</li><li><span class="ico" style="--i:url(assets/icons/python.svg)" aria-hidden="true"></span>Python</li><li><span class="ico" style="--i:url(assets/icons/opencv.svg)" aria-hidden="true"></span>OpenCV</li><li><span class="ico" style="--i:url(assets/icons/streamlit.svg)" aria-hidden="true"></span>Streamlit</li></ul>
+            <p class="links">
+              <a class="btn btn-primary" href="https://myglowtone.com/" data-i18n="tryGlow">Try GlowTone</a>
+              <a href="https://github.com/Masanbat12/style-m" data-i18n="overview">StyleMatch overview</a>
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="cards">
+        <article class="card" id="p-sq" data-tags="ai data">
+          <div class="media media-text" aria-hidden="true"><span>RAG</span></div>
+          <p class="kicker" data-i18n="kPersonal">Working version, personal use</p>
+          <h3>SmartQuery</h3>
+          <p class="summary" data-i18n="sSq">A RAG and semantic search engine built from scratch, without LangChain.</p>
+          <ul class="points">
+            <li data-i18n="sq1">Searches PDFs, tables, code and free text by meaning</li>
+            <li data-i18n="sq2">Qdrant vector store, filtered by document type and language</li>
+            <li data-i18n="sq3">Retrieval quality measured on a golden question set</li>
+          </ul>
+          <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/python.svg)" aria-hidden="true"></span>Python</li><li><span class="ico" style="--i:url(assets/icons/qdrant.svg)" aria-hidden="true"></span>Qdrant</li><li><span class="ico" style="--i:url(assets/icons/huggingface.svg)" aria-hidden="true"></span>sentence-transformers</li></ul>
+          <p class="links"><span class="note" data-i18n="notPublic">Code not public yet</span></p>
+        </article>
+
+        <article class="card" data-tags="web systems">
+          <div class="media yt" data-yt="K9mYv0ograo">
+            <a class="yt-play" href="https://youtu.be/K9mYv0ograo" aria-label="Play the HallSense demo video (YouTube)" data-i18n-attr="aria-label:vHall">
+              <img src="https://i.ytimg.com/vi/K9mYv0ograo/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+              <span class="play-icon" aria-hidden="true"></span>
+            </a>
+          </div>
+          <p class="kicker" data-i18n="kCapstone">HIT capstone, team project</p>
+          <h3>HallSense</h3>
+          <p class="summary" data-i18n="sHall">A real-time dashboard for campus facilities teams.</p>
+          <ul class="points">
+            <li data-i18n="hs1">Live sensor readings on a floor plan, over WebSockets</li>
+            <li data-i18n="hs2">A history of changes for later review</li>
+            <li data-i18n="hs3">Room, sensor and user-access management</li>
+          </ul>
+          <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/react.svg)" aria-hidden="true"></span>React</li><li><span class="ico" style="--i:url(assets/icons/nodedotjs.svg)" aria-hidden="true"></span>Node.js</li><li><span class="ico" style="--i:url(assets/icons/postgresql.svg)" aria-hidden="true"></span>PostgreSQL</li><li><span class="ico" style="--i:url(assets/icons/redis.svg)" aria-hidden="true"></span>Redis</li><li><span class="ico" style="--i:url(assets/icons/docker.svg)" aria-hidden="true"></span>Docker</li></ul>
+          <p class="links"><a href="https://github.com/Masanbat12/-room-detection-system---FS" data-i18n="docs">Poster and documentation</a></p>
+        </article>
+
+        <article class="card" data-tags="web">
+          <figure class="media">
+            <video controls preload="metadata" playsinline src="https://github.com/user-attachments/assets/89ef3449-c8d3-404a-8f6e-4b82478b4a0b#t=1" aria-label="Tzmicha demo video" data-i18n-attr="aria-label:vTz"></video>
+          </figure>
+          <p class="kicker" data-i18n="kLiveShort">Live</p>
+          <h3>Tzmicha</h3>
+          <p class="summary" data-i18n="sTz">Learn to invest with paper money, in Hebrew or English.</p>
+          <ul class="points">
+            <li data-i18n="tz1">A stock simulator and trading lab: short selling, limit orders, stop loss</li>
+            <li data-i18n="tz2">WCAG 2.1 AA, with 0 axe-core violations in both languages</li>
+          </ul>
+          <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/javascript.svg)" aria-hidden="true"></span>JavaScript</li><li><span class="ico" style="--i:url(assets/icons/chartdotjs.svg)" aria-hidden="true"></span>Chart.js</li></ul>
+          <p class="links">
+            <a href="https://masanbat12.github.io/tzmicha/" data-i18n="live">Live site</a>
+            <a href="https://github.com/Masanbat12/tzmicha" data-i18n="code">Code</a>
+          </p>
+        </article>
+
+        <article class="card" data-tags="systems">
+          <figure class="media">
+            <video controls preload="metadata" playsinline src="https://raw.githubusercontent.com/Masanbat12/AV-project/main/video%20of%20project%20working.mp4#t=1" aria-label="Autonomous vehicle demo video" data-i18n-attr="aria-label:vAv"></video>
+          </figure>
+          <p class="kicker" data-i18n="kCourse">Course project</p>
+          <h3 data-i18n="pAvTitle">Autonomous Vehicle Control</h3>
+          <p class="summary" data-i18n="sAv">A simulated car that keeps its lane, stops at stop signs and overtakes.</p>
+          <ul class="points">
+            <li data-i18n="av1">OpenCV lane and stop-sign detection</li>
+            <li data-i18n="av2">A state machine: follow, stop, overtake, return</li>
+            <li data-i18n="av3">PID steering control</li>
+          </ul>
+          <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/python.svg)" aria-hidden="true"></span>Python</li><li><span class="ico" style="--i:url(assets/icons/ros.svg)" aria-hidden="true"></span>ROS</li><li><span class="ico" style="--i:url(assets/icons/opencv.svg)" aria-hidden="true"></span>OpenCV</li></ul>
+          <p class="links"><a href="https://github.com/Masanbat12/AV-project" data-i18n="code">Code</a></p>
+        </article>
+
+        <article class="card" data-tags="mobile">
+          <div class="media media-text" aria-hidden="true"><span>Android</span></div>
+          <p class="kicker" data-i18n="kPersonalApp">Personal app</p>
+          <h3>Fitness App</h3>
+          <p class="summary" data-i18n="sFit">An Android fitness app with steps, workouts and daily challenges.</p>
+          <ul class="points">
+            <li data-i18n="ft1">Hardware step counter with a daily goal</li>
+            <li data-i18n="ft2">Google Sign-In, Firebase Auth and Firestore Security Rules</li>
+            <li data-i18n="ft3">Weekly progress and weight charts</li>
+          </ul>
+          <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/openjdk.svg)" aria-hidden="true"></span>Java</li><li><span class="ico" style="--i:url(assets/icons/android.svg)" aria-hidden="true"></span>Android</li><li><span class="ico" style="--i:url(assets/icons/firebase.svg)" aria-hidden="true"></span>Firebase</li></ul>
+          <p class="links"><a href="https://github.com/Masanbat12/Fitness-Application" data-i18n="code">Code</a></p>
+        </article>
+
+        <article class="card" data-tags="mobile">
+          <div class="media media-text" aria-hidden="true"><span>Flutter</span></div>
+          <p class="kicker" data-i18n="kPersonalApp">Personal app</p>
+          <h3>Smart Fridge Manager</h3>
+          <p class="summary" data-i18n="sSf">A real-time fridge inventory app.</p>
+          <ul class="points">
+            <li data-i18n="sf1">Live updates with Firestore streams</li>
+            <li data-i18n="sf2">Anonymous sign-in, with each user's data kept separate</li>
+          </ul>
+          <ul class="tech"><li><span class="ico" style="--i:url(assets/icons/flutter.svg)" aria-hidden="true"></span>Flutter</li><li><span class="ico" style="--i:url(assets/icons/dart.svg)" aria-hidden="true"></span>Dart</li><li><span class="ico" style="--i:url(assets/icons/firebase.svg)" aria-hidden="true"></span>Firebase</li></ul>
+          <p class="links"><a href="https://github.com/Masanbat12/Smart-Fridge-Manager-Flutter-Firebase" data-i18n="code">Code</a></p>
+        </article>
+      </div>
+
+      <h3 class="sub-h" data-i18n="courseH">Coursework</h3>
+      <ul class="course">
+        <li data-tags="systems"><a href="https://github.com/Masanbat12/c-graph-dijkstra">c-graph-dijkstra</a><span data-i18n="cDijkstra">A graph in C with Dijkstra's shortest path</span></li>
+        <li data-tags="systems"><a href="https://github.com/Masanbat12/cpp-tcp-client-server">cpp-tcp-client-server</a><span data-i18n="cTcp">TCP server and client in C++</span></li>
+        <li data-tags="systems"><a href="https://github.com/Masanbat12/openmp-daxpy-parallel">openmp-daxpy-parallel</a><span data-i18n="cOmp">DAXPY, serial and parallel with OpenMP</span></li>
+        <li data-tags="web"><a href="https://github.com/Masanbat12/django-learning-log">django-learning-log</a><span data-i18n="cDjango">A Django web app with user accounts</span></li>
+        <li data-tags="systems"><a href="https://github.com/Masanbat12/java-threadpool-line-counter">java-threadpool-line-counter</a><span data-i18n="cThreads">Threads, thread pools and a custom executor in Java</span></li>
+        <li data-tags="systems"><a href="https://github.com/Masanbat12/cpp-cowboy-vs-ninja-sim">cpp-cowboy-vs-ninja-sim</a><span data-i18n="cCowboy">An object-oriented battle simulation in C++</span></li>
+        <li data-tags="data ai"><a href="https://github.com/Masanbat12/housing-price-prediction-ml">housing-price-prediction-ml</a><span><span data-i18n="cHousing">House price prediction with scikit-learn</span> <a class="video-link" href="https://youtu.be/HqsAfwv8k6c" data-i18n="videoLink">Video</a></span></li>
+      </ul>
+    </section>
+    </div>
+    <div class="avatar-rail" aria-hidden="true">
+      <div class="avatar-stage">
+        <img class="avatar-pose is-on" data-pose="welcome" src="assets/avatar/avatar-welcome-768.webp" srcset="assets/avatar/avatar-welcome-480.webp 480w, assets/avatar/avatar-welcome-768.webp 768w" sizes="460px" width="768" height="1152" alt="" decoding="async" fetchpriority="high">
+        <img class="avatar-pose" data-pose="thinking" src="assets/avatar/avatar-thinking-768.webp" srcset="assets/avatar/avatar-thinking-480.webp 480w, assets/avatar/avatar-thinking-768.webp 768w" sizes="460px" width="768" height="1152" alt="" decoding="async">
+        <img class="avatar-pose" data-pose="coding" src="assets/avatar/avatar-coding-768.webp" srcset="assets/avatar/avatar-coding-480.webp 480w, assets/avatar/avatar-coding-768.webp 768w" sizes="460px" width="768" height="1152" alt="" decoding="async">
+      </div>
+    </div>
+    </div>
+
+    <!-- Verified stack: every row names a file in a repo that actually uses the tool. -->
+    <section class="wrap section" id="stack" data-track="stack" aria-labelledby="stack-h">
+      <div class="section-head">
+        <h2 id="stack-h" data-i18n="stackH">Stack, with proof</h2>
+        <p class="intro" data-i18n="stackIntro">Each tool links to a file in a project that uses it.</p>
+      </div>
+
+      <div class="ledger">
+        <div class="group">
+          <h3 data-i18n="gLang">Languages</h3>
+          <ul>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/python.svg)" aria-hidden="true"></span><span class="skill">Python</span></span><a class="proof" href="https://github.com/Masanbat12/AV-project/blob/main/smart_driver.py">AV-project / smart_driver.py</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/javascript.svg)" aria-hidden="true"></span><span class="skill">JavaScript</span></span><a class="proof" href="https://github.com/Masanbat12/CyberSprint14/blob/main/site/app.js">CyberSprint14 / site/app.js</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/openjdk.svg)" aria-hidden="true"></span><span class="skill">Java</span></span><a class="proof" href="https://github.com/Masanbat12/Fitness-Application/blob/main/src/main/java/com/example/fitnessapp/FitnessLogic.java">Fitness-Application / FitnessLogic.java</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/c.svg)" aria-hidden="true"></span><span class="skill">C</span></span><a class="proof" href="https://github.com/Masanbat12/c-graph-dijkstra/blob/main/graph.c">c-graph-dijkstra / graph.c</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/cplusplus.svg)" aria-hidden="true"></span><span class="skill">C++</span></span><a class="proof" href="https://github.com/Masanbat12/cpp-tcp-client-server/blob/main/server.cpp">cpp-tcp-client-server / server.cpp</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/dart.svg)" aria-hidden="true"></span><span class="skill">Dart</span></span><a class="proof" href="https://github.com/Masanbat12/Smart-Fridge-Manager-Flutter-Firebase/blob/main/lib/product_service.dart">Smart-Fridge / product_service.dart</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/gen-database.svg)" aria-hidden="true"></span><span class="skill">SQL</span></span><a class="proof" href="https://github.com/Masanbat12/Product-Management-System/blob/main/Product_Menagement/src/ProductDAO.java">Product-Management-System / ProductDAO.java</a></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3 data-i18n="gFw">Frameworks and libraries</h3>
+          <ul>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/qdrant.svg)" aria-hidden="true"></span><span class="ico" style="--i:url(assets/icons/huggingface.svg)" aria-hidden="true"></span><span class="skill">Qdrant, sentence-transformers</span></span><span class="proof proof-private" data-i18n="proofSmartQuery">SmartQuery / pyproject.toml (code not public yet)</span></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/scikitlearn.svg)" aria-hidden="true"></span><span class="ico" style="--i:url(assets/icons/pandas.svg)" aria-hidden="true"></span><span class="skill">scikit-learn, pandas</span></span><a class="proof" href="https://github.com/Masanbat12/housing-price-prediction-ml/blob/main/Assignment2_supervised_learning_flow.ipynb">housing-price-prediction-ml / notebook</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/opencv.svg)" aria-hidden="true"></span><span class="skill">OpenCV</span></span><a class="proof" href="https://github.com/Masanbat12/AV-project/blob/main/smart_driver.py">AV-project / smart_driver.py</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/django.svg)" aria-hidden="true"></span><span class="skill">Django</span></span><a class="proof" href="https://github.com/Masanbat12/django-learning-log/blob/main/requirements.txt">django-learning-log / requirements.txt</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/flutter.svg)" aria-hidden="true"></span><span class="skill">Flutter</span></span><a class="proof" href="https://github.com/Masanbat12/Smart-Fridge-Manager-Flutter-Firebase/blob/main/pubspec.yaml">Smart-Fridge / pubspec.yaml</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/android.svg)" aria-hidden="true"></span><span class="skill">Android SDK</span></span><a class="proof" href="https://github.com/Masanbat12/Fitness-Application/tree/main/src/main/java/com/example/fitnessapp">Fitness-Application / src/main</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/chartdotjs.svg)" aria-hidden="true"></span><span class="skill">Chart.js</span></span><a class="proof" href="https://github.com/Masanbat12/tzmicha/blob/main/index.html">tzmicha / index.html</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/plotly.svg)" aria-hidden="true"></span><span class="skill">Plotly</span></span><a class="proof" href="https://github.com/Masanbat12/Global-Earthquakes-Visualization/blob/main/eq_world_map.py">Global-Earthquakes / eq_world_map.py</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/gen-cpu.svg)" aria-hidden="true"></span><span class="skill">OpenMP</span></span><a class="proof" href="https://github.com/Masanbat12/openmp-daxpy-parallel/blob/main/daxpy_loop/daxy_loop.cpp">openmp-daxpy-parallel / daxy_loop.cpp</a></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3 data-i18n="gPractice">Platforms and practices</h3>
+          <ul>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/firebase.svg)" aria-hidden="true"></span><span class="skill">Firebase Auth, Firestore</span></span><a class="proof" href="https://github.com/Masanbat12/Smart-Fridge-Manager-Flutter-Firebase/blob/main/lib/product_service.dart">Smart-Fridge / product_service.dart</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/gen-a11y.svg)" aria-hidden="true"></span><span class="skill" data-i18n="skA11y">Accessibility, WCAG 2.1 AA</span></span><a class="proof" href="https://github.com/Masanbat12/tzmicha/blob/main/README.md#accessibility">tzmicha / README.md</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/gen-shield.svg)" aria-hidden="true"></span><span class="skill" data-i18n="skSec">Web security headers</span></span><a class="proof" href="https://github.com/Masanbat12/CyberSprint14/blob/main/site/_headers">CyberSprint14 / site/_headers</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/gen-plug.svg)" aria-hidden="true"></span><span class="skill" data-i18n="skSockets">TCP sockets</span></span><a class="proof" href="https://github.com/Masanbat12/cpp-tcp-client-server/blob/main/server.cpp">cpp-tcp-client-server / server.cpp</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/gen-threads.svg)" aria-hidden="true"></span><span class="skill" data-i18n="skThreads">Java concurrency</span></span><a class="proof" href="https://github.com/Masanbat12/java-threadpool-line-counter/blob/master/src/main/java/Part_B/CustomExecutor.java">java-threadpool-line-counter / CustomExecutor.java</a></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/electron.svg)" aria-hidden="true"></span><span class="skill">SmartQuery Study</span></span><span class="proof proof-private" data-i18n="proofElectron">Electron app / package.json (code not public yet)</span></li>
+            <li><span class="sk"><span class="ico" style="--i:url(assets/icons/pytest.svg)" aria-hidden="true"></span><span class="skill">pytest</span></span><span class="proof proof-private" data-i18n="proofPytest">SmartQuery / tests (code not public yet)</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="also"><p data-i18n="alsoLabel">Also used, in projects whose code isn't public:</p> <ul class="tags also-list"><li><span class="ico" style="--i:url(assets/icons/nodedotjs.svg)" aria-hidden="true"></span>Node.js</li><li><span class="ico" style="--i:url(assets/icons/express.svg)" aria-hidden="true"></span>Express</li><li><span class="ico" style="--i:url(assets/icons/react.svg)" aria-hidden="true"></span>React</li><li><span class="ico" style="--i:url(assets/icons/postgresql.svg)" aria-hidden="true"></span>PostgreSQL</li><li><span class="ico" style="--i:url(assets/icons/redis.svg)" aria-hidden="true"></span>Redis</li><li><span class="ico" style="--i:url(assets/icons/gen-plug.svg)" aria-hidden="true"></span>WebSockets</li><li><span class="ico" style="--i:url(assets/icons/docker.svg)" aria-hidden="true"></span>Docker</li><li><span class="ico" style="--i:url(assets/icons/mongodb.svg)" aria-hidden="true"></span>MongoDB</li><li><span class="ico" style="--i:url(assets/icons/supabase.svg)" aria-hidden="true"></span>Supabase</li><li><span class="ico" style="--i:url(assets/icons/firebase.svg)" aria-hidden="true"></span>Firestore Security Rules</li></ul></div>
+      <div class="close-cta">
+        <p data-i18n="closeLine">The CV has the full list of courses, projects and dates.</p>
+        <a class="btn btn-primary cv-link" href="assets/cv.pdf" download="Masanbat-Mulu-CV.pdf" data-cv hidden data-i18n="cv">Download CV</a>
+        <a class="btn btn-ghost" href="mailto:masanbat12@gmail.com" data-i18n="emailBtn">Email me</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="wrap foot">
+    <p data-i18n="privacy">This site logs anonymous visit data (referrer, approximate country, device) to see where visitors come from. No cookies and no IP addresses are stored. Browsers that send Do Not Track are not logged. YouTube videos load from YouTube only when you press play.</p>
+    <p class="foot-links"><a href="accessibility.html" data-i18n="a11yLink">Accessibility statement</a></p>
+  </footer>
+
+  <script src="avatar-scroll.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
