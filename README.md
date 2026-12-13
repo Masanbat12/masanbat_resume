@@ -1,6 +1,6 @@
-# masanbat12.github.io
+# masanbat_resume
 
-Personal portfolio of Masanbat Mulu, served by GitHub Pages at https://masanbat12.github.io.
+Personal portfolio of Masanbat Mulu, served by GitHub Pages at https://masanbat12.github.io/masanbat_resume/.
 
 A static site with no build step: `index.html`, `styles.css`, `app.js`. English and Hebrew (RTL), light and dark themes, project filters, and a stack list where every skill links to the code that uses it.
 
@@ -28,6 +28,6 @@ Then open http://localhost:8080. Add `?lang=he` or `?lang=en` to force a languag
 
 Share these so the alerts say where a visitor came from:
 
-- https://masanbat12.github.io/?ref=linkedin
-- https://masanbat12.github.io/?ref=email
-- https://masanbat12.github.io/?ref=cv
+- https://masanbat12.github.io/masanbat_resume/?ref=linkedin
+- https://masanbat12.github.io/masanbat_resume/?ref=email
+- https://masanbat12.github.io/masanbat_resume/?ref=cv

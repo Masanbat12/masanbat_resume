@@ -25,7 +25,7 @@ The page stays fully static. Tracking is off until you finish these steps and se
    ```
    Wrangler prints a URL like `https://portfolio-visits.<your-subdomain>.workers.dev`.
 4. **Turn tracking on.** Put that URL in `TRACK_ENDPOINT` at the top of `app.js`, commit and push.
-5. **Test it.** Open `https://masanbat12.github.io/?ref=test` on your phone, scroll, then switch tabs. You should get two alerts.
+5. **Test it.** Open `https://masanbat12.github.io/masanbat_resume/?ref=test` on your phone, scroll, then switch tabs. You should get two alerts.
 
 ## What is and isn't collected
 
