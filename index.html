@@ -34,7 +34,6 @@
     })();
   </script>
   <link rel="preload" href="assets/fonts/heebo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" type="image/webp" href="assets/avatar/avatar-welcome-768.webp" imagesrcset="assets/avatar/avatar-welcome-480.webp 480w, assets/avatar/avatar-welcome-768.webp 768w" imagesizes="(min-width: 1100px) 460px, 240px">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -72,13 +71,9 @@
       start column = who, role, one-line pitch, CV and contact;
       end column = availability, core skills, and the three projects worth opening first.
     -->
-    <!-- AvatarScroll: the avatar stays in a sticky column beside hero, About/Contact and Projects,
-         and changes pose (welcome, thinking, coding) as each scene reaches the middle of the screen. -->
-    <div class="story wrap" data-avatar-scroll>
-    <div class="story-content">
-    <section class="hero" id="top" data-scene="welcome" data-enter data-track="hero" aria-labelledby="name">
+    <div class="wrap">
+    <section class="hero" id="top" data-enter data-track="hero" aria-labelledby="name">
       <div class="hero-main">
-        <img class="avatar-inline avatar-inline-welcome" src="assets/avatar/avatar-welcome-480.webp" srcset="assets/avatar/avatar-welcome-480.webp 480w, assets/avatar/avatar-welcome-768.webp 768w" sizes="240px" width="480" height="720" alt="Masanbat Mulu" decoding="async">
         <p class="badge"><span class="dot" aria-hidden="true"></span><span data-i18n="badge">Open to junior developer roles</span></p>
         <h1 id="name">Masanbat Mulu</h1>
         <p class="role" data-i18n="role">Software Developer, AI &amp; Web</p>
@@ -105,8 +100,7 @@
     </section>
 
     <!-- About and contact right after the hero (owner's choice): who I am and how to reach me come before the work. -->
-    <section class="section split" data-scene="thinking" aria-label="About and contact" data-i18n-attr="aria-label:splitLabel">
-      <img class="avatar-inline avatar-inline-thinking" src="assets/avatar/avatar-thinking-480.webp" srcset="assets/avatar/avatar-thinking-480.webp 480w, assets/avatar/avatar-thinking-768.webp 768w" sizes="240px" width="480" height="720" alt="" decoding="async" loading="lazy">
+    <section class="section split" aria-label="About and contact" data-i18n-attr="aria-label:splitLabel">
       <div id="about" data-track="about">
         <h2 data-i18n="aboutH">About</h2>
         <p data-i18n="about1">I'm Masanbat, Messi to most people. I have a B.Sc. in Computer Science from the Holon Institute of Technology and I'm looking for my first role as a software developer.</p>
@@ -130,8 +124,7 @@
     </section>
 
     <!-- Projects: two wide features, then six cards in an even grid (3 + 3 on desktop). Filters use data-tags. -->
-    <section class="section" id="projects" data-scene="coding" data-track="projects" aria-labelledby="projects-h">
-      <img class="avatar-inline avatar-inline-coding" src="assets/avatar/avatar-coding-480.webp" srcset="assets/avatar/avatar-coding-480.webp 480w, assets/avatar/avatar-coding-768.webp 768w" sizes="240px" width="480" height="720" alt="" decoding="async" loading="lazy">
+    <section class="section" id="projects" data-track="projects" aria-labelledby="projects-h">
       <div class="section-head">
         <h2 id="projects-h" data-i18n="projectsH">Projects</h2>
         <p class="intro" data-i18n="projectsIntro">Most projects have a short demo video. Videos play only when you press play.</p>
@@ -298,14 +291,6 @@
       </ul>
     </section>
     </div>
-    <div class="avatar-rail" aria-hidden="true">
-      <div class="avatar-stage">
-        <img class="avatar-pose is-on" data-pose="welcome" src="assets/avatar/avatar-welcome-768.webp" srcset="assets/avatar/avatar-welcome-480.webp 480w, assets/avatar/avatar-welcome-768.webp 768w" sizes="460px" width="768" height="1152" alt="" decoding="async" fetchpriority="high">
-        <img class="avatar-pose" data-pose="thinking" src="assets/avatar/avatar-thinking-768.webp" srcset="assets/avatar/avatar-thinking-480.webp 480w, assets/avatar/avatar-thinking-768.webp 768w" sizes="460px" width="768" height="1152" alt="" decoding="async">
-        <img class="avatar-pose" data-pose="coding" src="assets/avatar/avatar-coding-768.webp" srcset="assets/avatar/avatar-coding-480.webp 480w, assets/avatar/avatar-coding-768.webp 768w" sizes="460px" width="768" height="1152" alt="" decoding="async">
-      </div>
-    </div>
-    </div>
 
     <!-- Verified stack: every row names a file in a repo that actually uses the tool. -->
     <section class="wrap section" id="stack" data-track="stack" aria-labelledby="stack-h">
@@ -369,7 +354,6 @@
     <p class="foot-links"><a href="accessibility.html" data-i18n="a11yLink">Accessibility statement</a></p>
   </footer>
 
-  <script src="avatar-scroll.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>
