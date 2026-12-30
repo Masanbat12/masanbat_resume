@@ -152,6 +152,13 @@ html:lang(he) .hero h1 { letter-spacing: 0; }
 .cards { display: grid; gap: 16px; margin-block-start: 16px; }
 @media (min-width: 720px) { .cards { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1040px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+/* Five cards: three on the first row, two wider ones on the second. A filtered list keeps equal columns. */
+@media (min-width: 1040px) {
+  .cards:not(:has(> .card[hidden])) { grid-template-columns: repeat(6, 1fr); }
+  .cards:not(:has(> .card[hidden])) > .card { grid-column: span 2; }
+  .cards:not(:has(> .card[hidden])) > .card:nth-child(n + 4) { grid-column: span 3; }
+  .cards:not(:has(> .card[hidden])) > .card:nth-child(n + 4) .media-text { aspect-ratio: 7 / 2; }
+}
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
 .card h3 { font-size: 1.3rem; }
 .summary { font-size: 1.02rem; }
